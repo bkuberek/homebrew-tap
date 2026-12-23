@@ -16,13 +16,19 @@ A formula installs a tool that Homebrew sets up on your machine (cstudy runs on 
 
 ## Install
 
-Install any tool by its full name, as in the table. Homebrew taps this repository on first use.
-
-Homebrew 7 asks you to trust a third-party tap before some other commands read it, for example `brew info cstudy`. Trust it once:
+Homebrew installs from a third-party tap only after you trust it. Trust this tap once:
 
 ```bash
 brew trust bkuberek/tap
 ```
+
+Then install any tool by its full name, as in the table, for example:
+
+```bash
+brew install bkuberek/tap/codeatc
+```
+
+Homebrew taps this repository on first use.
 
 ## Upgrade and remove
 
@@ -34,7 +40,7 @@ brew uninstall cstudy      # or: brew uninstall codeatc, brew uninstall spmeta
 
 ## After installing
 
-- **codeatc** installs `atc-tower` (the console), `atcd` (the machine daemon) and `atc` (the CLI and MCP server). It needs tmux and Claude Code or Codex. Run `atc-tower setup local` to start the console and the daemon as user services, then open the address it prints. See the [README](https://github.com/bkuberek/codeatc#readme) and [codeatc.com](https://codeatc.com).
+- **codeatc** installs `atc-tower` (the console), `atcd` (the machine daemon) and `atc` (the CLI and MCP server). It needs tmux and Claude Code or Codex. Trust the tap first (`brew trust bkuberek/tap`), then install it. Run `atc-tower setup local` to start the console and the daemon as user services, then open the address it prints. See the [README](https://github.com/bkuberek/codeatc#readme) and [codeatc.com](https://codeatc.com).
 - **cstudy** needs the language toolchains you practice in (Python via uv, Node.js, Java 21). See the [toolchains guide](https://github.com/bkuberek/coding-study/blob/main/docs/guides/toolchains.md), then run `cstudy init` and `cstudy doctor`.
 - **spmeta**: see its [README](https://github.com/bkuberek/spmeta#readme).
 - **ropeshift** drives an agent CLI you install and sign in to yourself (Claude Code in this release). Run `ropeshift init`, then see the [onboarding guide](https://github.com/bkuberek/ropeshift/blob/main/docs/onboarding.md). Run the daemon with `brew services start ropeshift` or `ropeshift service install`, not both.
