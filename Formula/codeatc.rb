@@ -6,28 +6,28 @@
 class Codeatc < Formula
   desc "Supervise Claude Code and Codex sessions from one console"
   homepage "https://codeatc.com"
-  version "0.24.0"
+  version "0.25.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/bkuberek/codeatc/releases/download/v#{version}/codeatc_#{version}_darwin_arm64.tar.gz"
-      sha256 "3dd4717110321fd7bb0685881adb28b893cdcdcaeb04b48d1cf9074e7e72a4c7"
+      sha256 "d8cde33ca0cb552881501022b776e70441c6d06e3119967e34dd82a269600f65"
     end
     on_intel do
       url "https://github.com/bkuberek/codeatc/releases/download/v#{version}/codeatc_#{version}_darwin_amd64.tar.gz"
-      sha256 "50855a218f478642a9a21227fe97ce232426105b5dcfbbe82ad5603eeaf37abb"
+      sha256 "5461eff35f469b0c55c1516b3c806d42ae684b7c756e5b5e85eef91fa5de0207"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/bkuberek/codeatc/releases/download/v#{version}/codeatc_#{version}_linux_arm64.tar.gz"
-      sha256 "96182021c90e1b169153628e6eb24c40b4bd723bc5602dcb2a17e4f92643748e"
+      sha256 "2238b59c700d2af0ab67005f312df484cc8b58330f58a4ce43c1990b63f2e0e4"
     end
     on_intel do
       url "https://github.com/bkuberek/codeatc/releases/download/v#{version}/codeatc_#{version}_linux_amd64.tar.gz"
-      sha256 "1f95a6ccbd87ae4ae2f92f7772f39abbb17a7f52e5cc7cc2444d990032559d9a"
+      sha256 "d385a89a8aa049898ac72bde19962498a381b3aef5551bfe501f3d5b658f2490"
     end
   end
 
